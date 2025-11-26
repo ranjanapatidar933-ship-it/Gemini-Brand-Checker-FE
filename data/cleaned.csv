@@ -1,0 +1,4 @@
+Prompt,Brand,Mentioned,Position,Fallback
+"${(r.prompt || "").replace(/\/g"," )},${(r.brand || ).replace(/\/g, "")}",Yes,36,No
+"${(r.prompt || "").replace(/\/g"," )},${(r.brand || ).replace(/\/g, "")}",Yes,3,No
+"${(r.prompt || "").replace(/\/g"," )},${(r.brand || ).replace(/\/g, "")}",Yes,123,No
