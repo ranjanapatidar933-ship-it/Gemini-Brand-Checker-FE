@@ -3,7 +3,7 @@ import BrandForm from "./components/BrandForm.jsx";
 import ResultsTable from "./components/ResultsTable.jsx";
 
 const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || "http://localhost:5000";
+  import.meta.env.VITE_API_BASE_URL;
 
 export default function App() {
   const [results, setResults] = useState([]);
